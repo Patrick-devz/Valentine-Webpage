@@ -1,0 +1,171 @@
+@font-face {
+    font-family: Caveat;
+    src: url(assets/fonts/Caveat-VariableFont_wght.ttf);
+}
+
+@font-face {
+    font-family: Dancing Script;
+    src: url(assets/fonts/DancingScript-VariableFont_wght.ttf);
+}
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background: radial-gradient(circle at center, #5a3e2b, #2f1b12);
+    background-size: cover;
+}
+
+.backBtn{
+    position: absolute;
+    top: 20px;
+    left: 50px;
+    cursor: pointer;
+}
+
+#back{
+    display: flex;
+    font-size: 30px;
+    font-family: "Caveat", sans-serif;
+    font-weight: 700;
+    color: white;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.7);
+    animation: float 4s ease-in-out infinite;
+
+}
+
+#mobileBack{
+    display: none;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    width: 35%;
+    height: 97%;
+    border-radius: 15px;
+    padding: 0px 10px;
+
+
+    background-image: url(assets/images/Vintage\ Paper\ Background\ With\ Old\ Feather\ Pen\,\ Vintage\ Paper\,\ Old\ Paper\,\ Paper\ Background\ Image\ And\ Wallpaper\ for\ Free\ Download.jpg);
+    background-size: cover;
+    background-position: 450px 0px;
+}
+
+.container h2{
+    display: flex;
+    margin: 10px 0px 0px 5px;
+    font-family: "Caveat", sans-serif;
+    font-size: 2rem;
+    align-self: center;
+}
+
+.container p{
+    margin: 7px 0px 5px 0px;
+}
+
+.dearMatilda{
+    margin: 7px 0px 5px 0px;
+    font-size: 1.6rem;
+    font-weight: 900;
+    font-family: "Caveat";
+}
+
+.letterSect {
+    font-size: 1.1rem;
+    font-weight: 900;
+    font-family: "Dancing Script", sans-serif;
+    color: #4b3621;
+}
+
+.conclusion{
+    display: flex;
+    flex-direction: column;
+    margin: 15px 0px 0px 0px;
+}
+
+.conclusion p{
+    margin: 0px 0px 0px 0px;
+    font-size: 1.3rem;
+    font-weight: 900;
+    font-family: "Dancing Script", sans-serif;
+    text-align: end;
+}
+
+@keyframes float {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.15);}
+}
+
+
+
+
+@media (max-width: 768px) {
+    body{
+        overflow: auto;
+    }
+
+    #back{
+       display: none;
+    }
+
+    .backBtn{
+        position: absolute;
+        top: px;
+        left: 20px;
+        display: flex;
+    }
+
+    #mobileBack{
+        display: flex;
+        font-size: 30px;
+        font-weight: 700;
+        color: rgb(20, 167, 52);
+        text-shadow: 0 0 10px rgba(58, 20, 197, 0.7);
+        animation: float 3s ease-in-out infinite;
+        margin: 0;
+        padding: 0;
+    }
+
+    .container{
+        width: 95%;
+        height: fit-content;
+        padding: 0px 10px 10px 10px;
+    }
+
+    .conclusion{
+        margin: 5px 0px 0px 0px;
+
+    }
+}
+
+@media (max-width: 1024px) and (min-width: 769px) {
+        .container{
+        width: 60%;
+        height: 70%;
+        padding: 0px 10px 10px 10px;
+
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+
+    }
+
+    .letterSect{
+        font-size: 23px;
+    }
+
+    .conclusion{
+        margin: 0px 0px 0px 0px;
+
+    }
+
+}
